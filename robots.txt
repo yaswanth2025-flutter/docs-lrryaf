@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://news-1vw3y9.wedang77win.store/sitemap.xml
